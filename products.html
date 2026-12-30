@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products · NEXORA</title>
+<meta name="description" content="Smart home and building automation product catalogue with filters by category, technology and connectivity.">
+
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="brand/nexora-icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="products" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<header class=""><div class="hb">
+  <a class="logo" href="index.html"><img src="brand/nexora-logo-white.svg" width="140" height="54" alt="NEXORA home"></a>
+  <nav class="scroll" aria-label="Main"><a href="products.html" class="on" aria-current="page">Products</a><a href="solutions.html">Solutions</a><a href="technologies.html">Technologies</a><a href="resources.html">Resources</a><a href="contact.html#dealer">Become a partner</a><a href="contact.html">Contact</a></nav>
+  <div class="mk"><label class="small" for="mkt">Market</label><select id="mkt"><option>UAE</option><option>India</option></select><button class="btn sm inq" type="button" data-inq>Send inquiry</button></div>
+</div></header>
+<main id="main">
+
+<section class="band"><div class="wrap">
+  <div class="head"><div><p class="crumb"><a href="index.html">Home</a>/<span>Products</span></p><h1 style="margin:12px 0 14px">Product catalogue</h1><p class="lead">Filter by category, technology, connectivity and more. Built to grow past 1,000 models.</p></div></div>
+  <div class="cata">
+    <aside class="flt" id="flt" aria-label="Filters"></aside>
+    <div>
+      <div class="bar"><input class="inp" id="q" type="search" placeholder="Search by name or model" aria-label="Search products" style="max-width:420px"><span class="small" id="cnt"></span></div>
+      <div class="grid g4" id="plist"><noscript>Enable JavaScript to filter and view products.</noscript></div>
+      <p class="small" style="margin-top:18px">Sample catalogue. Models and specifications are illustrative.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">
+  <div class="ft">
+    <div><a class="logo" href="index.html"><img src="brand/nexora-logo-white.svg" width="166" height="64" alt="NEXORA home"></a><p style="margin-top:14px;font-size:15px">Smart living and intelligent buildings across the UAE and India.</p><p style="margin-top:10px;font-size:15px"><a href="mailto:info@nexora.com">info@nexora.com</a><br>www.nexora.com</p></div>
+    <div><b>Products</b><ul><li><a href="products.html?cat=sw">Smart Switches & Controls</a></li><li><a href="products.html?cat=light">Smart Lighting</a></li><li><a href="products.html?cat=sensor">Sensors & Detectors</a></li><li><a href="products.html?cat=climate">Climate & HVAC</a></li><li><a href="products.html?cat=curtain">Curtains & Shading</a></li><li><a href="products.html?cat=security">Smart Security</a></li></ul></div>
+    <div><b>Technologies</b><ul><li><a href="products.html?tech=Tuya">Tuya Smart</a></li><li><a href="products.html?tech=KNX">KNX Automation</a></li><li><a href="products.html?tech=Matter">Matter Smart Home</a></li><li><a href="products.html?tech=Zigbee">Zigbee</a></li><li><a href="products.html?tech=DALI">DALI and other</a></li></ul></div>
+    <div><b>Company</b><ul><li><a href="solutions.html">Solutions</a></li><li><a href="resources.html">Resources</a></li><li><a href="contact.html#dealer">Become a dealer</a></li><li><a href="contact.html">Contact</a></li><li><a href="brand.html">Brand guidelines</a></li><li><a href="admin.html">Enquiries inbox</a></li></ul></div>
+  </div>
+  <div class="fbot"><span>© 2026 NEXORA. All rights reserved.</span><span>Products, models and specifications shown are illustrative and not verified for real devices.</span></div>
+</div></footer>
+<button class="fab" id="fab" type="button" data-inq aria-controls="qd" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Get a quote</span></button>
+<aside class="qd" id="qd" aria-label="Send an inquiry" hidden><div class="qd-h"><b>Send an inquiry</b><button type="button" id="qx" aria-label="Close">×</button></div><form class="enq" data-kind="Quotation" novalidate>
+ <label>Full name *<input class="inp" name="name" autocomplete="name" required><span class="err"></span></label>
+ <label>Company<input class="inp" name="company" autocomplete="organization"></label>
+ <label>Email *<input class="inp" name="email" type="email" autocomplete="email" required><span class="err"></span></label>
+ <label>Phone<input class="inp" name="phone" type="tel" autocomplete="tel"></label>
+ <label>Enquiry type<select class="inp" name="type"><option selected>Quotation</option><option>Dealer or integrator application</option><option>Technical support</option><option>General</option></select></label>
+ <label>I am a<select class="inp" name="role"><option>Homeowner</option><option>Architect</option><option>Consultant</option><option>System integrator</option><option>Dealer or distributor</option><option>Developer or contractor</option></select></label>
+ <label>Project location<select class="inp" name="country"><option>UAE</option><option>India</option><option>Other</option></select></label>
+ <label>Project type<select class="inp" name="project"><option>Villa or apartment</option><option>Residential tower</option><option>Hotel</option><option>Office</option><option>Retail</option><option>Other</option></select></label>
+ <label class="full">Product or range<input class="inp" name="product" value=""></label>
+ <label>Quantity<input class="inp" name="qty" type="number" min="1"></label>
+ <label>Timeline<select class="inp" name="when"><option>Within 1 month</option><option>1–3 months</option><option>3–6 months</option><option>Later or not sure</option></select></label>
+ <label class="full">Project details<textarea class="inp" name="message"></textarea></label>
+ <div class="full row"><button class="btn" type="submit">Send enquiry</button><span class="small fs"></span></div>
+</form></aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
